@@ -12,7 +12,7 @@
   "threads:cold_hedge__": 0,
   "threads:dokiusstock": 0,
   "threads:dontstopinvest": 13,
-  "threads:dontstopinvestingok": 32,
+  "threads:dontstopinvestingok": 33,
   "threads:dreaming_buffett": 0,
   "threads:eunice_bbu": 0,
   "threads:fit.ttok": 0,
@@ -22,9 +22,9 @@
   "threads:growth_papa": 0,
   "threads:gten_btc": 0,
   "threads:heejinson87": 0,
-  "threads:ji_ni_su_": 408,
+  "threads:ji_ni_su_": 409,
   "threads:jkimmorgan": 0,
-  "threads:jntrdr": 67,
+  "threads:jntrdr": 68,
   "threads:joo___wol2": 0,
   "threads:jwlee090": 0,
   "threads:kurtsaltrichter": 0,
@@ -53,9 +53,9 @@
  },
  "last_error": {
   "threads:dontstopinvest": "11/27 19:55 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:dontstopinvestingok": "11/29 20:21 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:ji_ni_su_": "11/29 20:21 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:jntrdr": "11/29 20:21 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:dontstopinvestingok": "11/29 21:20 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:ji_ni_su_": "11/29 21:20 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:jntrdr": "11/29 21:20 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "x:DanZanger": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:MarkRitchie_II": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:ReturnDriver": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
@@ -64,7 +64,7 @@
   "x:markminervini": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:monsterstocks1": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]"
  },
- "last_run": 1795951294,
+ "last_run": 1795954823,
  "seen": {
   "facebook:100012191809083": [
    "1774135789669464",
@@ -2947,7 +2947,9 @@
    "4040917005593723806",
    "4040930441157260036",
    "4040933070767658281",
-   "4040935198328366437"
+   "4040935198328366437",
+   "4041063468077381806",
+   "4041063476542083340"
   ],
   "threads:thebeekeep_er": [
    "3841637930666929908",
