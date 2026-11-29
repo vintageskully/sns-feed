@@ -9,10 +9,10 @@
   "threads:amisyoori": 0,
   "threads:bae_ma100": 0,
   "threads:big_t_story": 0,
-  "threads:cold_hedge__": 2,
+  "threads:cold_hedge__": 0,
   "threads:dokiusstock": 0,
   "threads:dontstopinvest": 13,
-  "threads:dontstopinvestingok": 35,
+  "threads:dontstopinvestingok": 36,
   "threads:dreaming_buffett": 0,
   "threads:eunice_bbu": 0,
   "threads:fit.ttok": 0,
@@ -22,9 +22,9 @@
   "threads:growth_papa": 0,
   "threads:gten_btc": 0,
   "threads:heejinson87": 0,
-  "threads:ji_ni_su_": 411,
+  "threads:ji_ni_su_": 412,
   "threads:jkimmorgan": 0,
-  "threads:jntrdr": 70,
+  "threads:jntrdr": 71,
   "threads:joo___wol2": 0,
   "threads:jwlee090": 0,
   "threads:kurtsaltrichter": 0,
@@ -52,11 +52,10 @@
   "x:monsterstocks1": 7
  },
  "last_error": {
-  "threads:cold_hedge__": "11/30 05:41 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvest": "11/27 19:55 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:dontstopinvestingok": "11/30 05:41 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:ji_ni_su_": "11/30 05:41 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:jntrdr": "11/30 05:41 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:dontstopinvestingok": "11/30 06:39 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:ji_ni_su_": "11/30 06:39 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:jntrdr": "11/30 06:39 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "x:DanZanger": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:MarkRitchie_II": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:ReturnDriver": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
@@ -65,7 +64,7 @@
   "x:markminervini": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:monsterstocks1": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]"
  },
- "last_run": 1795984915,
+ "last_run": 1795988384,
  "seen": {
   "facebook:100012191809083": [
    "1774135789669464",
@@ -840,7 +839,9 @@
    "4040965051637069028",
    "4040990987585593258",
    "4040995231642442067",
-   "4041050048377171787"
+   "4041050048377171787",
+   "4041319049854168817",
+   "4041366953478306931"
   ],
   "threads:dokiusstock": [
    "4018418285313921774",
@@ -3800,7 +3801,8 @@
    "4041225547980005401",
    "4041256044395523385",
    "4041286214997297122",
-   "4041316255222332093"
+   "4041316255222332093",
+   "4041346251837612654"
   ],
   "threads:uptrendfollower": [
    "3987524990480433115",
