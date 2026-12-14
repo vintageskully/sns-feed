@@ -6,23 +6,23 @@
   "facebook:100012191809083": 0,
   "facebook:huckjin.kwon": 0,
   "facebook:jiho.yoon.7547": 0,
-  "threads:amisyoori": 60,
+  "threads:amisyoori": 61,
   "threads:bae_ma100": 0,
   "threads:big_t_story": 0,
-  "threads:cold_hedge__": 26,
+  "threads:cold_hedge__": 27,
   "threads:dokiusstock": 0,
   "threads:dontstopinvest": 13,
-  "threads:dontstopinvestingok": 94,
+  "threads:dontstopinvestingok": 95,
   "threads:dreaming_buffett": 0,
   "threads:eunice_bbu": 0,
   "threads:fit.ttok": 0,
   "threads:flow_harbor": 0,
   "threads:flowhjy": 0,
-  "threads:good_trader__": 25,
+  "threads:good_trader__": 26,
   "threads:growth_papa": 0,
   "threads:gten_btc": 0,
   "threads:heejinson87": 0,
-  "threads:ji_ni_su_": 472,
+  "threads:ji_ni_su_": 473,
   "threads:jkimmorgan": 0,
   "threads:jntrdr": 0,
   "threads:joo___wol2": 0,
@@ -43,7 +43,7 @@
   "threads:trader_yul": 0,
   "threads:trendspider": 0,
   "threads:uptrendfollower": 0,
-  "threads:withyoori": 57,
+  "threads:withyoori": 58,
   "threads:writer92tothemoney": 0,
   "threads:yu_dong7": 0,
   "x:DanZanger": 7,
@@ -55,13 +55,13 @@
   "x:monsterstocks1": 7
  },
  "last_error": {
-  "threads:amisyoori": "12/14 12:56 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:cold_hedge__": "12/14 12:56 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:amisyoori": "12/14 13:50 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:cold_hedge__": "12/14 13:50 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvest": "11/27 19:55 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:dontstopinvestingok": "12/14 12:56 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:good_trader__": "12/14 12:56 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:ji_ni_su_": "12/14 12:56 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:withyoori": "12/14 12:56 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:dontstopinvestingok": "12/14 13:50 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:good_trader__": "12/14 13:50 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:ji_ni_su_": "12/14 13:50 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:withyoori": "12/14 13:50 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "x:DanZanger": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:MarkRitchie_II": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:ReturnDriver": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
@@ -70,7 +70,7 @@
   "x:markminervini": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:monsterstocks1": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]"
  },
- "last_run": 1797220616,
+ "last_run": 1797223848,
  "seen": {
   "facebook:100012191809083": [
    "1774135789669464",
@@ -4464,7 +4464,6 @@
    "4047439806179028228"
   ],
   "threads:trader_yul": [
-   "4018538383773189916",
    "4019757955331273003",
    "4019758165893729164",
    "4019848090764843412",
@@ -4763,7 +4762,8 @@
    "4051148147539501879",
    "4051592389109904172",
    "4051601816990919870",
-   "4051625111182269272"
+   "4051625111182269272",
+   "4051704099639435806"
   ],
   "threads:trendspider": [
    "4034860826708904742",
@@ -5030,7 +5030,8 @@
    "4051590979151488731",
    "4051594844305309779",
    "4051628921741283781",
-   "4051666568908010404"
+   "4051666568908010404",
+   "4051704701354549195"
   ],
   "threads:uptrendfollower": [
    "3987524990480433115",
