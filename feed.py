@@ -613,12 +613,20 @@ def main():
         for acc in accounts:
             key = f"{acc['platform']}:{acc['handle']}"
             ok_count, total = summary.get(acc["platform"], (0, 0))
+            # 그날 첫 확인에서 실패한 계정(정지·삭제 등)은 하루 동안 건너뜀
+            if state.setdefault("skip_today", {}).get(key) == today:
+                continue
+            first_try_today = state.setdefault("tried_on", {}).get(key) != today
+            state["tried_on"][key] = today
             try:
                 posts = fetchers[acc["platform"]](ctx_for(acc["platform"]), acc)
             except Exception as e:
                 msg = str(e).splitlines()[0][:200]
                 log(f"[실패] {key}: {msg}")
                 errors.append(f"{key}: {msg}")
+                if first_try_today and acc["platform"] == "threads":
+                    state["skip_today"][key] = today
+                    log(f"  → 오늘 첫 확인에서 실패해서 오늘은 더 이상 확인 안 함")
                 state["fails"][key] = state["fails"].get(key, 0) + 1
                 state.setdefault("last_error", {})[key] = f"{now:%m/%d %H:%M} {msg}"
                 if state["fails"][key] >= WARN_AFTER_FAILS and not state["warned"].get(key):
