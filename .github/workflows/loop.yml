@@ -1,0 +1,63 @@
+name: SNS loop
+
+# GitHub 예약 실행이 자주 빠져서, 한 번 시작하면 약 5시간 45분 동안
+# 30분마다 스스로 실행하고, 끝나기 전에 다음 차례를 직접 이어서 시작한다.
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/loop.yml"]
+  schedule:
+    - cron: "17 * * * *"   # 사슬이 끊겼을 때 다시 잇는 예비용
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: sns-loop
+  cancel-in-progress: false
+
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Run every 30 minutes
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          X_COOKIES: ${{ secrets.X_COOKIES }}
+          FB_COOKIES: ${{ secrets.FB_COOKIES }}
+        run: |
+          git config user.name "sns-feed-bot"
+          git config user.email "sns-feed-bot@users.noreply.github.com"
+          end=$(( $(date +%s) + 345*60 ))
+          while :; do
+            git pull -q --rebase origin main || true
+            python feed.py || echo "실행 오류 (다음 차례에 다시 시도)"
+            git add state.json
+            if ! git diff --cached --quiet; then
+              git commit -qm "update state"
+              for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+            fi
+            now=$(date +%s)
+            next=$(( (now / 1800 + 1) * 1800 + 180 ))   # 다음 :03 또는 :33
+            [ $next -ge $end ] && break
+            sleep $(( next - now ))
+          done
+      - name: Start next loop
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run loop.yml --ref main
