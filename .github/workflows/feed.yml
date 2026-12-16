@@ -1,11 +1,6 @@
 name: SNS to Telegram
 
 on:
-  schedule:
-    # 한국 시간 05:03 ~ 23:03, 30분마다 (GitHub 시간은 UTC = 한국 -9시간)
-    - cron: "3,33 20-23 * * *"
-    - cron: "3,33 0-13 * * *"
-    - cron: "3 14 * * *"
   push:
     paths: ["test-run.txt", "backfill.txt"]   # 이 파일을 바꾸면 바로 실행
   workflow_dispatch:
@@ -23,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: sns-feed
+  group: sns-loop
   cancel-in-progress: false
 
 jobs:
