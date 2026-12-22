@@ -5,7 +5,7 @@
  "fails": {
   "facebook:100012191809083": 0,
   "facebook:huckjin.kwon": 0,
-  "facebook:jiho.yoon.7547": 0,
+  "facebook:jiho.yoon.7547": 1,
   "threads:amisyoori": 71,
   "threads:bae_ma100": 0,
   "threads:big_t_story": 0,
@@ -55,6 +55,7 @@
   "x:monsterstocks1": 7
  },
  "last_error": {
+  "facebook:jiho.yoon.7547": "12/22 21:03 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
   "threads:amisyoori": "12/22 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:cold_hedge__": "12/22 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvest": "11/27 19:55 글을 찾지 못함(페이지 구조 변경 또는 차단)",
