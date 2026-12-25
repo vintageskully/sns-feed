@@ -4,8 +4,8 @@
  "digest_date": "2026-12-25",
  "fails": {
   "facebook:100012191809083": 0,
-  "facebook:huckjin.kwon": 2,
-  "facebook:jiho.yoon.7547": 3,
+  "facebook:huckjin.kwon": 0,
+  "facebook:jiho.yoon.7547": 0,
   "threads:amisyoori": 74,
   "threads:bae_ma100": 0,
   "threads:big_t_story": 0,
@@ -55,8 +55,6 @@
   "x:monsterstocks1": 7
  },
  "last_error": {
-  "facebook:huckjin.kwon": "12/25 10:03 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
-  "facebook:jiho.yoon.7547": "12/25 10:03 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
   "threads:amisyoori": "12/25 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:cold_hedge__": "12/25 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvest": "11/27 19:55 글을 찾지 못함(페이지 구조 변경 또는 차단)",
@@ -72,7 +70,7 @@
   "x:markminervini": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:monsterstocks1": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]"
  },
- "last_run": 1798160580,
+ "last_run": 1798162380,
  "seen": {
   "facebook:100012191809083": [
    "1774135789669464",
@@ -4470,7 +4468,9 @@
    "4058593862159479395",
    "4059008766351326599",
    "4059008767534163205",
-   "4059531145205300466"
+   "4059531145205300466",
+   "4059593198674649682",
+   "4059593200000093329"
   ],
   "threads:ryan_k_park": [
    "4040350804901701919",
