@@ -1,28 +1,28 @@
 {
  "backfill_done": "2026-11-02 07:00 ~ 2026-11-02 11:00",
  "chat_id": "7688773585",
- "digest_date": "2026-12-27",
+ "digest_date": "2026-12-28",
  "fails": {
   "facebook:100012191809083": 0,
   "facebook:huckjin.kwon": 0,
   "facebook:jiho.yoon.7547": 0,
-  "threads:amisyoori": 76,
+  "threads:amisyoori": 77,
   "threads:bae_ma100": 0,
   "threads:big_t_story": 0,
-  "threads:cold_hedge__": 41,
+  "threads:cold_hedge__": 42,
   "threads:dokiusstock": 0,
   "threads:dontstopinvest": 13,
-  "threads:dontstopinvestingok": 109,
+  "threads:dontstopinvestingok": 110,
   "threads:dreaming_buffett": 0,
   "threads:eunice_bbu": 0,
   "threads:fit.ttok": 0,
   "threads:flow_harbor": 0,
   "threads:flowhjy": 0,
-  "threads:good_trader__": 40,
+  "threads:good_trader__": 41,
   "threads:growth_papa": 0,
   "threads:gten_btc": 0,
   "threads:heejinson87": 0,
-  "threads:ji_ni_su_": 487,
+  "threads:ji_ni_su_": 488,
   "threads:jkimmorgan": 0,
   "threads:jntrdr": 0,
   "threads:joo___wol2": 0,
@@ -43,7 +43,7 @@
   "threads:trader_yul": 0,
   "threads:trendspider": 0,
   "threads:uptrendfollower": 0,
-  "threads:withyoori": 72,
+  "threads:withyoori": 73,
   "threads:writer92tothemoney": 0,
   "threads:yu_dong7": 0,
   "x:DanZanger": 7,
@@ -55,13 +55,13 @@
   "x:monsterstocks1": 7
  },
  "last_error": {
-  "threads:amisyoori": "12/27 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:cold_hedge__": "12/27 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:amisyoori": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:cold_hedge__": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvest": "11/27 19:55 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:dontstopinvestingok": "12/27 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:good_trader__": "12/27 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:ji_ni_su_": "12/27 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:withyoori": "12/27 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:dontstopinvestingok": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:good_trader__": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:ji_ni_su_": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
+  "threads:withyoori": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "x:DanZanger": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:MarkRitchie_II": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:ReturnDriver": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
@@ -70,7 +70,7 @@
   "x:markminervini": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:monsterstocks1": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]"
  },
- "last_run": 1798380180,
+ "last_run": 1798401781,
  "seen": {
   "facebook:100012191809083": [
    "1774135789669464",
@@ -1737,7 +1737,8 @@
    "4060521174023204614",
    "4060606083378628239",
    "4060658413084401099",
-   "4060696506809874690"
+   "4060696506809874690",
+   "4061436395331962703"
   ],
   "threads:eunice_bbu": [
    "3709189055545685152",
@@ -1899,13 +1900,11 @@
    "4061246312065965025",
    "4061246361634269673",
    "4061381757073127429",
-   "4061381794394053216"
+   "4061381794394053216",
+   "4061491531722457156",
+   "4061491582783936454"
   ],
   "threads:flowhjy": [
-   "4038262970698441501",
-   "4038262971176637051",
-   "4038547716014891622",
-   "4038551697407652537",
    "4038551699278274654",
    "4038551699899041493",
    "4038551705150298773",
@@ -2201,7 +2200,11 @@
    "4061209299732971928",
    "4061338865784906838",
    "4061338866581817729",
-   "4061338868074947646"
+   "4061338868074947646",
+   "4061456556193501425",
+   "4061456556604560104",
+   "4061456557174997224",
+   "4061456557275629019"
   ],
   "threads:good_trader__": [
    "3848308452268048694",
@@ -2671,7 +2674,9 @@
    "4061208030888879777",
    "4061214047525710377",
    "4061229741654970469",
-   "4061401186053925115"
+   "4061401186053925115",
+   "4061540209489663951",
+   "4061540211075115103"
   ],
   "threads:ji_ni_su_": [
    "4021177610675671501",
@@ -3052,7 +3057,9 @@
    "4059830852401923870",
    "4059830853744078123",
    "4060479566720178526",
-   "4061120131245521233"
+   "4061120131245521233",
+   "4061436010789338706",
+   "4061499275715118618"
   ],
   "threads:jntrdr": [
    "3627405459167716811",
@@ -3713,7 +3720,12 @@
    "4061400938581408834",
    "4061401010908014320",
    "4061429785410954534",
-   "4061429859188788055"
+   "4061429859188788055",
+   "4061520758077431953",
+   "4061520821755341238",
+   "4061556802869064523",
+   "4061604496409144812",
+   "4061604568022700361"
   ],
   "threads:mr_mam_stock": [
    "4013360371201161554",
@@ -4470,7 +4482,10 @@
    "4060304526434840379",
    "4060492539265416876",
    "4060629648740961813",
-   "4061165198530024292"
+   "4061165198530024292",
+   "4061494492338822243",
+   "4061495973087491293",
+   "4061496080780476256"
   ],
   "threads:return.driver_1": [
    "4043846635071018403",
@@ -4693,12 +4708,10 @@
    "4059952274676002582",
    "4059996419952140854",
    "4061088872902293986",
-   "4061370189845516014"
+   "4061370189845516014",
+   "4061444094782264697"
   ],
   "threads:sumisland": [
-   "4035831060818410147",
-   "4035840713161797591",
-   "4035853162896286976",
    "4035860650517403765",
    "4035954082045268903",
    "4035964919489253467",
@@ -4995,7 +5008,10 @@
    "4061327409471305374",
    "4061348492945688987",
    "4061407164740675359",
-   "4061421244692061419"
+   "4061421244692061419",
+   "4061467956202732728",
+   "4061498888993390374",
+   "4061540565325981204"
   ],
   "threads:thebeekeep_er": [
    "3841637930666929908",
@@ -5856,10 +5872,6 @@
    "4061341991186875108"
   ],
   "threads:trendspider": [
-   "4041316255222332093",
-   "4041346251837612654",
-   "4041376648075332965",
-   "4041420018798281681",
    "4041437113882863283",
    "4041467230344748167",
    "4041497120020837640",
@@ -6155,7 +6167,11 @@
    "4061088673286113952",
    "4061088742802457502",
    "4061126701462172316",
-   "4061399835077234043"
+   "4061399835077234043",
+   "4061473833924479304",
+   "4061511542638012102",
+   "4061549896226589687",
+   "4061586971164310103"
   ],
   "threads:uptrendfollower": [
    "3987524990480433115",
@@ -7033,53 +7049,53 @@
   ]
  },
  "skip_today": {
-  "threads:amisyoori": "2026-12-27",
-  "threads:cold_hedge__": "2026-12-27",
-  "threads:dontstopinvestingok": "2026-12-27",
-  "threads:good_trader__": "2026-12-27",
-  "threads:ji_ni_su_": "2026-12-27",
-  "threads:withyoori": "2026-12-27"
+  "threads:amisyoori": "2026-12-28",
+  "threads:cold_hedge__": "2026-12-28",
+  "threads:dontstopinvestingok": "2026-12-28",
+  "threads:good_trader__": "2026-12-28",
+  "threads:ji_ni_su_": "2026-12-28",
+  "threads:withyoori": "2026-12-28"
  },
  "tried_on": {
-  "facebook:100012191809083": "2026-12-27",
-  "facebook:huckjin.kwon": "2026-12-27",
-  "facebook:jiho.yoon.7547": "2026-12-27",
-  "threads:amisyoori": "2026-12-27",
-  "threads:bae_ma100": "2026-12-27",
-  "threads:cold_hedge__": "2026-12-27",
-  "threads:dokiusstock": "2026-12-27",
-  "threads:dontstopinvestingok": "2026-12-27",
-  "threads:dreaming_buffett": "2026-12-27",
-  "threads:eunice_bbu": "2026-12-27",
-  "threads:fit.ttok": "2026-12-27",
-  "threads:flow_harbor": "2026-12-27",
-  "threads:flowhjy": "2026-12-27",
-  "threads:good_trader__": "2026-12-27",
-  "threads:growth_papa": "2026-12-27",
-  "threads:gten_btc": "2026-12-27",
-  "threads:heejinson87": "2026-12-27",
-  "threads:ji_ni_su_": "2026-12-27",
-  "threads:jkimmorgan": "2026-12-27",
-  "threads:jntrdr": "2026-12-27",
-  "threads:joo___wol2": "2026-12-27",
-  "threads:jwlee090": "2026-12-27",
-  "threads:kurtsaltrichter": "2026-12-27",
-  "threads:mr_mam_stock": "2026-12-27",
-  "threads:myp_240": "2026-12-27",
-  "threads:peekaboo.daddy_4": "2026-12-27",
-  "threads:physi0.trader": "2026-12-27",
-  "threads:raimund_korea": "2026-12-27",
-  "threads:return.driver_1": "2026-12-27",
-  "threads:ryan_k_park": "2026-12-27",
-  "threads:sumisland": "2026-12-27",
-  "threads:trader.darren": "2026-12-27",
-  "threads:trader_coink": "2026-12-27",
-  "threads:trader_yul": "2026-12-27",
-  "threads:trendspider": "2026-12-27",
-  "threads:uptrendfollower": "2026-12-27",
-  "threads:withyoori": "2026-12-27",
-  "threads:writer92tothemoney": "2026-12-27",
-  "threads:yu_dong7": "2026-12-27"
+  "facebook:100012191809083": "2026-12-28",
+  "facebook:huckjin.kwon": "2026-12-28",
+  "facebook:jiho.yoon.7547": "2026-12-28",
+  "threads:amisyoori": "2026-12-28",
+  "threads:bae_ma100": "2026-12-28",
+  "threads:cold_hedge__": "2026-12-28",
+  "threads:dokiusstock": "2026-12-28",
+  "threads:dontstopinvestingok": "2026-12-28",
+  "threads:dreaming_buffett": "2026-12-28",
+  "threads:eunice_bbu": "2026-12-28",
+  "threads:fit.ttok": "2026-12-28",
+  "threads:flow_harbor": "2026-12-28",
+  "threads:flowhjy": "2026-12-28",
+  "threads:good_trader__": "2026-12-28",
+  "threads:growth_papa": "2026-12-28",
+  "threads:gten_btc": "2026-12-28",
+  "threads:heejinson87": "2026-12-28",
+  "threads:ji_ni_su_": "2026-12-28",
+  "threads:jkimmorgan": "2026-12-28",
+  "threads:jntrdr": "2026-12-28",
+  "threads:joo___wol2": "2026-12-28",
+  "threads:jwlee090": "2026-12-28",
+  "threads:kurtsaltrichter": "2026-12-28",
+  "threads:mr_mam_stock": "2026-12-28",
+  "threads:myp_240": "2026-12-28",
+  "threads:peekaboo.daddy_4": "2026-12-28",
+  "threads:physi0.trader": "2026-12-28",
+  "threads:raimund_korea": "2026-12-28",
+  "threads:return.driver_1": "2026-12-28",
+  "threads:ryan_k_park": "2026-12-28",
+  "threads:sumisland": "2026-12-28",
+  "threads:trader.darren": "2026-12-28",
+  "threads:trader_coink": "2026-12-28",
+  "threads:trader_yul": "2026-12-28",
+  "threads:trendspider": "2026-12-28",
+  "threads:uptrendfollower": "2026-12-28",
+  "threads:withyoori": "2026-12-28",
+  "threads:writer92tothemoney": "2026-12-28",
+  "threads:yu_dong7": "2026-12-28"
  },
  "warned": {
   "threads:amisyoori": true,
