@@ -15,7 +15,7 @@
   "threads:dontstopinvestingok": 110,
   "threads:dreaming_buffett": 0,
   "threads:eunice_bbu": 0,
-  "threads:fit.ttok": 1,
+  "threads:fit.ttok": 0,
   "threads:flow_harbor": 0,
   "threads:flowhjy": 0,
   "threads:good_trader__": 41,
@@ -24,7 +24,7 @@
   "threads:heejinson87": 0,
   "threads:ji_ni_su_": 488,
   "threads:jkimmorgan": 0,
-  "threads:jntrdr": 1,
+  "threads:jntrdr": 0,
   "threads:joo___wol2": 0,
   "threads:jwlee090": 0,
   "threads:kurtsaltrichter": 0,
@@ -40,7 +40,7 @@
   "threads:thebeekeep_er": 0,
   "threads:trader.darren": 0,
   "threads:trader_coink": 0,
-  "threads:trader_yul": 1,
+  "threads:trader_yul": 0,
   "threads:trendspider": 0,
   "threads:uptrendfollower": 0,
   "threads:withyoori": 73,
@@ -59,11 +59,8 @@
   "threads:cold_hedge__": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvest": "11/27 19:55 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvestingok": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:fit.ttok": "12/28 18:03 Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.threads.com/@fit.ttok",
   "threads:good_trader__": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:ji_ni_su_": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
-  "threads:jntrdr": "12/28 18:03 Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.threads.com/@jntrdr",
-  "threads:trader_yul": "12/28 18:03 Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.threads.com/@trader_yul",
   "threads:withyoori": "12/28 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "x:DanZanger": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:MarkRitchie_II": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
@@ -73,7 +70,7 @@
   "x:markminervini": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:monsterstocks1": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]"
  },
- "last_run": 1798448581,
+ "last_run": 1798448878,
  "seen": {
   "facebook:100012191809083": [
    "1774135789669464",
@@ -5619,7 +5616,6 @@
    "4061994273566872712"
   ],
   "threads:trader_yul": [
-   "4024068320521230295",
    "4024079946553132103",
    "4024079947048056799",
    "4024102316907070174",
@@ -5918,7 +5914,8 @@
    "4061795073268814245",
    "4061875268528035043",
    "4061914483928229877",
-   "4061956550473737732"
+   "4061956550473737732",
+   "4062004973772084812"
   ],
   "threads:trendspider": [
    "4041928847331341126",
