@@ -4,8 +4,8 @@
  "digest_date": "2027-01-02",
  "fails": {
   "facebook:100012191809083": 0,
-  "facebook:huckjin.kwon": 4,
-  "facebook:jiho.yoon.7547": 5,
+  "facebook:huckjin.kwon": 5,
+  "facebook:jiho.yoon.7547": 6,
   "threads:amisyoori": 82,
   "threads:bae_ma100": 0,
   "threads:big_t_story": 0,
@@ -55,8 +55,8 @@
   "x:monsterstocks1": 7
  },
  "last_error": {
-  "facebook:huckjin.kwon": "01/02 22:33 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
-  "facebook:jiho.yoon.7547": "01/02 22:33 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
+  "facebook:huckjin.kwon": "01/02 23:03 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
+  "facebook:jiho.yoon.7547": "01/02 23:03 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
   "threads:amisyoori": "01/02 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvest": "11/27 19:55 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvestingok": "01/02 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
@@ -71,7 +71,7 @@
   "x:markminervini": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:monsterstocks1": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]"
  },
- "last_run": 1798896780,
+ "last_run": 1798898580,
  "seen": {
   "facebook:100012191809083": [
    "1774135789669464",
@@ -1849,7 +1849,9 @@
    "4065593651195569584",
    "4065603923222394876",
    "4065606883151063917",
-   "4065611046744367183"
+   "4065611046744367183",
+   "4065779469382082679",
+   "4065779778946888664"
   ],
   "threads:eunice_bbu": [
    "3709189055545685152",
@@ -2688,7 +2690,8 @@
    "4063939639021420536",
    "4064350069906247203",
    "4064622090015462979",
-   "4065394460668746861"
+   "4065394460668746861",
+   "4065766480033670316"
   ],
   "threads:heejinson87": [
    "3791944259483101687",
@@ -3988,7 +3991,8 @@
    "4065288757230409492",
    "4065324354246370509",
    "4065672761145969882",
-   "4065750896290586086"
+   "4065750896290586086",
+   "4065777109776212274"
   ],
   "threads:mr_mam_stock": [
    "4013360371201161554",
@@ -7559,6 +7563,7 @@
   "threads:yu_dong7": "2027-01-02"
  },
  "warned": {
+  "facebook:jiho.yoon.7547": true,
   "threads:amisyoori": true,
   "threads:dontstopinvest": true,
   "threads:dontstopinvestingok": true,
