@@ -4,8 +4,8 @@
  "digest_date": "2027-01-02",
  "fails": {
   "facebook:100012191809083": 0,
-  "facebook:huckjin.kwon": 5,
-  "facebook:jiho.yoon.7547": 5,
+  "facebook:huckjin.kwon": 6,
+  "facebook:jiho.yoon.7547": 6,
   "threads:amisyoori": 82,
   "threads:bae_ma100": 0,
   "threads:big_t_story": 0,
@@ -55,8 +55,8 @@
   "x:monsterstocks1": 7
  },
  "last_error": {
-  "facebook:huckjin.kwon": "01/02 12:03 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
-  "facebook:jiho.yoon.7547": "01/02 12:03 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
+  "facebook:huckjin.kwon": "01/02 12:33 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
+  "facebook:jiho.yoon.7547": "01/02 12:33 페이스북 로그인 풀림/보안확인 — FB_COOKIES 다시 등록 필요",
   "threads:amisyoori": "01/02 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvest": "11/27 19:55 글을 찾지 못함(페이지 구조 변경 또는 차단)",
   "threads:dontstopinvestingok": "01/02 05:03 글을 찾지 못함(페이지 구조 변경 또는 차단)",
@@ -71,7 +71,7 @@
   "x:markminervini": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]",
   "x:monsterstocks1": "11/02 19:03 글을 찾지 못함 [제목:잠시만 기다리십시오… / 응답:없음 / 화면글:0]"
  },
- "last_run": 1798858980,
+ "last_run": 1798860780,
  "seen": {
   "facebook:100012191809083": [
    "1774135789669464",
@@ -196,7 +196,8 @@
    "2766339703782396",
    "2768704980212535",
    "2769172543499112",
-   "2770586490024384"
+   "2770586490024384",
+   "2771227763293590"
   ],
   "facebook:huckjin.kwon": [
    "25322468414105753",
@@ -2904,10 +2905,6 @@
    "4023558691706064230"
   ],
   "threads:jkimmorgan": [
-   "4026221798047827923",
-   "4026239156367908754",
-   "4026297952414933161",
-   "4026304652874297415",
    "4026673763018070692",
    "4026942107147285712",
    "4026943936962725147",
@@ -3203,7 +3200,11 @@
    "4064778562586253407",
    "4064817881443145245",
    "4064843948857644079",
-   "4065379507825245205"
+   "4065379507825245205",
+   "4065460180061751440",
+   "4065460181554918315",
+   "4065460183039698277",
+   "4065460184415418816"
   ],
   "threads:jntrdr": [
    "3627405459167716811",
@@ -7498,6 +7499,8 @@
   "threads:yu_dong7": "2027-01-02"
  },
  "warned": {
+  "facebook:huckjin.kwon": true,
+  "facebook:jiho.yoon.7547": true,
   "threads:amisyoori": true,
   "threads:dontstopinvest": true,
   "threads:dontstopinvestingok": true,
